@@ -29,6 +29,7 @@ Eine Villa fuer technologieaffine Fuehrungskraefte, Unternehmer und Entscheider,
 - `Recherche/Standortbewertung.md` fuer Standortlogik
 - `Foerderung/Foerderprogramme.md` fuer Foerderkandidaten
 - `Betrieb/Personal_und_Migration.md` fuer Personal- und Migrationsaspekte
+- `Immobilien/Villa_Varese/` fuer konkrete Objektunterlagen zur Villa-/Immobilienspur im Raum Varese
 - `Notizen/Entscheidungen.md` fuer kurze Projektentscheidungen
 
 ## Arbeitsregeln
@@ -49,3 +50,4 @@ Eine Villa fuer technologieaffine Fuehrungskraefte, Unternehmer und Entscheider,
 - Businessplan strukturieren und spaeter mit Zahlen fuellen.
 - Foerderprogramme aktuell recherchieren.
 - Pruefen, ob italienische Gesellschaft, deutsche Struktur oder hybride Struktur sinnvoll ist.
+- Varese-/Venegono-Unterlagen erneut beschaffen oder hochladen; der alte lokale Ordner `volles_potential` wurde auf Wunsch geloescht und enthielt die frueher sichtbaren Unterlagen.

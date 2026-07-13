@@ -22,6 +22,7 @@ Eine Villa fuer technologieaffine Fuehrungskraefte, Unternehmer und Entscheider,
 - [Recherche/Standortbewertung.md](Recherche/Standortbewertung.md)
 - [Foerderung/Foerderprogramme.md](Foerderung/Foerderprogramme.md)
 - [Betrieb/Personal_und_Migration.md](Betrieb/Personal_und_Migration.md)
+- [Immobilien/Villa_Varese/README.md](Immobilien/Villa_Varese/README.md)
 - [Notizen/Entscheidungen.md](Notizen/Entscheidungen.md)
 
 ## Arbeitsregeln

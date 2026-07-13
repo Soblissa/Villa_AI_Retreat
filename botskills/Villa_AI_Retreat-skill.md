@@ -9,7 +9,7 @@ Diese Datei zuerst lesen, bevor in diesem Repository geplant, geaendert oder zus
 
 - Lokaler Pfad: `/home/turyia/.openclaw/workspace/Villa_AI_Retreat`
 - GitHub: `https://github.com/Soblissa/Villa_AI_Retreat`
-- Standardbranch: noch pruefen; frisch angelegtes Repo
+- Standardbranch: `main`
 - Owner/Organisation laut URL: `Soblissa`
 
 ## Kontext
@@ -45,7 +45,6 @@ Eine Villa fuer technologieaffine Fuehrungskraefte, Unternehmer und Entscheider,
 
 ## Offene Punkte
 
-- Branch/Remote nach erstem Push bestaetigen.
 - Konkrete Objektannahmen sammeln.
 - Businessplan strukturieren und spaeter mit Zahlen fuellen.
 - Foerderprogramme aktuell recherchieren.
